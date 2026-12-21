@@ -1,6 +1,6 @@
 <p align="center">
-  <a href="README.md"><img src="https://img.shields.io/badge/简体中文-ab1b2b?style=for-the-badge" alt="简体中文"></a>
-  <a href="README.en.md"><img src="https://img.shields.io/badge/English-English-006f3c" alt="English"></a>
+  <a href="README.md"><img src="https://img.shields.io/badge/简体中文-ab1b2b?style=for-the-badge&label=%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87" alt="简体中文"></a>
+  <a href="README.en.md"><img src="https://img.shields.io/badge/English-2da44e?style=for-the-badge" alt="English"></a>
 </p>
 
 # spatialmind-auth（中文版）
