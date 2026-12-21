@@ -1,6 +1,6 @@
 {
   "name": "spatialmind-auth",
-  "version": "0.1.3",
+  "version": "0.1.4",
   "description": "SpatialMind cloud sign-in for Magpie: daily check-in (签到) for credits and the credit balance (积分) on the Usage card",
   "type": "module",
   "main": "./index.mjs",
@@ -10,7 +10,8 @@
   "files": [
     "index.mjs",
     "README.md",
-    "README.en.md"
+    "README.en.md",
+    "icon.png"
   ],
   "keywords": [
     "opencode",
@@ -24,5 +25,13 @@
   "repository": {
     "type": "git",
     "url": "git+https://github.com/xxlovewei/spatialmind-magpie.git"
+  },
+  "magpie": {
+    "name": "SpatialMind",
+    "icon": "https://raw.githubusercontent.com/xxlovewei/spatialmind-magpie/main/icon.png",
+    "summary": {
+      "en": "SpatialMind cloud sign-in for Magpie: daily check-in for credits and the credit balance on the Usage card",
+      "zh": "SpatialMind 云端账号接入 magpie：每日自动签到领积分，Usage 卡片显示积分余额"
+    }
   }
 }
