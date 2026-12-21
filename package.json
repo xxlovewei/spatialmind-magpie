@@ -1,6 +1,6 @@
 {
   "name": "spatialmind-auth",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "description": "SpatialMind cloud sign-in for Magpie: daily check-in (签到) for credits and the credit balance (积分) on the Usage card",
   "type": "module",
   "main": "./index.mjs",
