@@ -3,7 +3,7 @@
   <a href="README.en.md"><img src="https://img.shields.io/badge/English-2da44e?style=for-the-badge" alt="English"></a>
 </p>
 
-# spatialmind-auth (English)
+# Daspatial SpatialMind Auto Check-in Plugin
 
 A [Magpie](https://usemagpie.ai) / [OpenCode](https://opencode.ai) provider plugin that signs in to
 [SpatialMind](https://www.daspatial.com/products/SpatialMind/) (a local geospatial AI desktop app, cloud at
