@@ -16,7 +16,7 @@ A [Magpie](https://usemagpie.ai) / [OpenCode](https://opencode.ai) provider plug
   `GET /api/billing/credits/balance`.
 
 It serves **no chat models** — SpatialMind has none of its own to give; this package is only the sign-in,
-check-in and balance. (Unofficial.)
+check-in and balance.
 
 ## Install
 
@@ -60,7 +60,7 @@ plugin calls the admin paths directly. Responses are a `{success, code, data}` e
 
 ## Notes
 
-- Unofficial: the check-in contract was read off the desktop app's own traffic and its admin API. A
+- The check-in contract was read off the desktop app's own traffic and its admin API. A
   "press the platform's daily activity button" automation like this may be against SpatialMind's terms —
   check their terms before using it.
 - MIT licensed.
